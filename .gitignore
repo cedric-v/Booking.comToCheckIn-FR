@@ -37,3 +37,14 @@ RESUME_PREPARATION.md
 run_conversion_2025.sh
 setup_git.sh
 
+
+# --- Secrets locaux : ne jamais commiter ---
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+secrets.local.json
+*service-account*.json
+*.pem
