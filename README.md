@@ -57,7 +57,9 @@ This script processes reservation data exported from Booking.com (in CSV, XLS, o
    - `openpyxl` for .xlsx files (Excel 2007+)
    - `xlrd` for .xls files (older Excel format, as exported by Booking.com)
 
-3. **Update the script:**
+3. **Set the file paths** (either pass them as arguments, e.g.
+   `python booking_to_checkinfr_converter.py "Check-in 2026-01-01 to 2026-12-31.xls" output_importation.csv`,
+   or edit the script):
    Edit the file paths in `booking_to_checkinfr_converter.py`:
    ```python
    source_file = "path/to/your/booking.com/export.xls"  # or .csv, .xlsx

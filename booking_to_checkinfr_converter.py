@@ -228,6 +228,12 @@ def get_value(row, key, alt_keys=None):
 
 def main():
     """Main conversion function."""
+    global source_file, output_file
+    # Usage: python booking_to_checkinfr_converter.py [source] [output]
+    if len(sys.argv) > 1:
+        source_file = sys.argv[1]
+    if len(sys.argv) > 2:
+        output_file = sys.argv[2]
     # Use local variable for template file (may be updated if example template is used)
     template_file_path = template_file
     
